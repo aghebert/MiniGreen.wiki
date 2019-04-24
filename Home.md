@@ -4,7 +4,7 @@ If you'd like to view our documentation, we have included it in our github repos
 
 Here are the links:
 
-[Project Proposal](https://github.com/aghebert/MiniGreen/blob/master/docs/Project%20Proposal%20v2.pdf)
-[Gantt Chart](https://github.com/aghebert/MiniGreen/blob/master/docs/MiniGreen_Gantt_v1.5.pdf)
-[Database Design](https://github.com/aghebert/MiniGreen/blob/master/docs/Database%20Design%20v1.png)
+[Project Proposal](https://github.com/aghebert/MiniGreen/blob/master/docs/Project%20Proposal%20v2.pdf)<br>
+[Gantt Chart](https://github.com/aghebert/MiniGreen/blob/master/docs/MiniGreen_Gantt_v1.5.pdf)<br>
+[Database Design](https://github.com/aghebert/MiniGreen/blob/master/docs/Database%20Design%20v1.png)<br>
 [Use Case](https://github.com/aghebert/MiniGreen/blob/master/docs/Minigreen%20Use%20Case%20v3.png)
