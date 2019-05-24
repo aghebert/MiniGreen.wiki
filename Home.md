@@ -11,3 +11,4 @@ Here are the links:
 [Class Diagrams](https://github.com/aghebert/MiniGreen/blob/master/docs/Class%20Diagram%20v4.png) <br>
 [Wireframes](https://github.com/aghebert/MiniGreen/blob/master/docs/Wireframe.pdf)<br>
 [Sequence Diagrams](https://github.com/aghebert/MiniGreen/blob/master/docs/Sequence%20Diagram%20-%20MiniGreen%20(1).pdf)<br>
+[Activity Diagrams](https://github.com/aghebert/MiniGreen/blob/master/docs/Activity%20Diagrams%20V4-Showing%20the%20Histogram.pdf)
