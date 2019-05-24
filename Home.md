@@ -9,4 +9,4 @@ Here are the links:
 [Entity Relationship Diagram](https://github.com/aghebert/MiniGreen/blob/master/docs/Entity%20Relationship%20Diagram%20v5.png)<br>
 [Use Case](https://github.com/aghebert/MiniGreen/blob/master/docs/Minigreen%20Use%20Case%20v3.png)<br>
 [Class Diagrams](https://github.com/aghebert/MiniGreen/blob/master/docs/Class%20Diagram%20v4.png) <br>
-[Wireframs](https://github.com/aghebert/MiniGreen/blob/master/docs/Wireframe.pdf)
+[Wireframes](https://github.com/aghebert/MiniGreen/blob/master/docs/Wireframe.pdf)
