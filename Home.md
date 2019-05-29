@@ -5,7 +5,7 @@ If you'd like to view our documentation, we have included it in our github repos
 Here are the links:
 
 [Project Proposal](https://github.com/aghebert/MiniGreen/blob/master/docs/Project%20Proposal%20v2.pdf)<br>
-[Gantt Chart](https://github.com/aghebert/MiniGreen/blob/master/docs/MiniGreen_Gantt_v1.5.pdf)<br>
+[Gantt Chart](https://github.com/aghebert/MiniGreen/blob/master/docs/Gantt%20v2.pdf)<br>
 [Entity Relationship Diagram](https://github.com/aghebert/MiniGreen/blob/master/docs/Entity%20Relationship%20Diagram%20v5.png)<br>
 [Use Case](https://github.com/aghebert/MiniGreen/blob/master/docs/Minigreen%20Use%20Case%20v3.png)<br>
 [Class Diagrams](https://github.com/aghebert/MiniGreen/blob/master/docs/Class%20Diagram%20v4.png) <br>
